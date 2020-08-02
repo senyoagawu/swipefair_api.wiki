@@ -1,12 +1,15 @@
 
-## Users/Authentication
-## Employer/Jobseeker View
+## User Auth
+## Employer vs Jobseeker View
 ## "Matchmaking"
 - Channels (filtered matchmaking)
 ## Message View
-- Direct Messaging between employer and jobseeker (react? sockets?)
-- Setup Interview
+- Direct Messaging
+- Interview Scheduling
 ## Profile Page
+- Profile/Company Pic
+- Education
+- Experiences
 ## Docker (stretch)
 ## TDD (stretch)
 ## Search (stretch)
