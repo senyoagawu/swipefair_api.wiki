@@ -7,6 +7,6 @@
 - Direct Messaging between employer and jobseeker (react? sockets?)
 - Setup Interview
 ## Profile Page
-## Docker (¿stretch?)
-## TDD (Stretch goal)
-## Search (Stretch goal)
+## Docker (stretch)
+## TDD (stretch)
+## Search (stretch)
