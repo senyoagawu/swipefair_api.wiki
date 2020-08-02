@@ -1,15 +1,16 @@
 
 ## User Auth
+-OAuth (LinkedIn)
 ## Employer vs Jobseeker View
 ## "Matchmaking"
 - Channels (filtered matchmaking)
 ## Message View
 - Direct Messaging
-- Interview Scheduling
+- Interview Scheduling (stretch)
 ## Profile Page
 - Profile/Company Pic
 - Education
 - Experiences
 ## Docker (stretch)
-## TDD (stretch)
+## Testing (stretch)
 ## Search (stretch)
