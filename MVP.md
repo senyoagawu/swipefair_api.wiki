@@ -1,7 +1,7 @@
 
 ## User Auth
 -OAuth (LinkedIn)
-## Employer vs Jobseeker View
+## Company vs Jobseeker View
 ## "Matchmaking"
 - Channels (filtered matchmaking)
 ## Message View
